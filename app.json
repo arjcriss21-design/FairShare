@@ -5,11 +5,11 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#000000"
     },
     "ios": {
       "supportsTablet": true
@@ -28,9 +28,10 @@
     },
     "plugins": [
       "expo-secure-store",
-      "expo-web-browser",
-      "expo-sharing",
-      "expo-font"
+      "expo-font",
+      "expo-notifications",
+      "expo-document-picker",
+      "expo-asset"
     ]
   }
 }
